@@ -2,7 +2,7 @@
 ## Miscellaneous
 |                                                                                                                                         | Upgrade        | Description                                                                                                                  | Cost           | Requirements |
 | --------------------------------------------------------------------------------------------------------------------------------------- | -------------- | ---------------------------------------------------------------------------------------------------------------------------- | -------------- | ------------ |
-| <img align="center" width="6%" src="https://github.com/fantasydisconnects/notTheMelvorYouKnow/blob/main/assets/shop/multitree_ii.png"/>| Multi-Tree II  | Unlock the ability to cut 3 different trees in Woodcutting. Logs, Skill XP and Mastery XP granted based on highest interval. | 25,000,000 GP  | None         |
+| <img align="center" width="50%" src="https://github.com/fantasydisconnects/notTheMelvorYouKnow/blob/main/assets/shop/multitree_ii.png"/>| Multi-Tree II  | Unlock the ability to cut 3 different trees in Woodcutting. Logs, Skill XP and Mastery XP granted based on highest interval. | 25,000,000 GP  | None         |
 | <img align="center" width="32" src="https://github.com/fantasydisconnects/notTheMelvorYouKnow/blob/main/assets/shop/multitree_iii.png"> | Multi-Tree III | Unlock the ability to cut 4 different trees in Woodcutting. Logs, Skill XP and Mastery XP granted based on highest interval. | 150,000,000 GP | None         |
 
 ## Auto Eat
