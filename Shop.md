@@ -2,13 +2,13 @@
 ## Miscellaneous
 |                                                                                                                                         | Upgrade        | Description                                                                                                                  | Cost           | Requirements |
 | --------------------------------------------------------------------------------------------------------------------------------------- | -------------- | ---------------------------------------------------------------------------------------------------------------------------- | -------------- | ------------ |
-| <img align="middle" loading="lazy" width="32" height="32" src="https://github.com/fantasydisconnects/notTheMelvorYouKnow/blob/main/assets/shop/multitree_ii.png"/>| Multi-Tree II  | Unlock the ability to cut 3 different trees in Woodcutting. Logs, Skill XP and Mastery XP granted based on highest interval. | 25,000,000 GP  | None         |
+| <img align="middle" loading="lazy" width="32" height="32" src="https://github.com/fantasydisconnects/notTheMelvorYouKnow/blob/main/assets/shop/multitree_ii.png">| Multi-Tree II  | Unlock the ability to cut 3 different trees in Woodcutting. Logs, Skill XP and Mastery XP granted based on highest interval. | 25,000,000 GP  | None         |
 | <img align="middle" loading="lazy" width="32" height="32" src="https://github.com/fantasydisconnects/notTheMelvorYouKnow/blob/main/assets/shop/multitree_iii.png"> | Multi-Tree III | Unlock the ability to cut 4 different trees in Woodcutting. Logs, Skill XP and Mastery XP granted based on highest interval. | 150,000,000 GP | None         |
 
 ## Auto Eat
 |                                                                                                                                      | Tier             | Minimum Threshold | Efficiency | Max Healing | Cost           |
 | ------------------------------------------------------------------------------------------------------------------------------------ | ---------------- | ----------------- | ---------- | ----------- | -------------- |
-| <img align="middle" width="32" src="https://github.com/fantasydisconnects/notTheMelvorYouKnow/blob/main/assets/shop/autoeat_iv.png"> | Auto Eat Tier IV | 45%               | 110%       | 90%         | 100,000,000 GP |
+| <img align="middle" width="32" src="https://github.com/fantasydisconnects/notTheMelvorYouKnow/blob/main/assets/shop/autoeat_iv.png"> | Auto Eat Tier IV | 45%               | 110%       | 90%         | 100,000,000 GP 00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000|
 | <img align="middle" width="32" src="https://github.com/fantasydisconnects/notTheMelvorYouKnow/blob/main/assets/shop/autoeat_v.png">  | Auto Eat Tier V  | 50%               | 120%       | 95%         | 500,000,000 GP |
 
 # Skill Upgrades
