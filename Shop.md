@@ -8,8 +8,8 @@
 ## Auto Eat
 |                                                                                                                                      | Tier             | Minimum Threshold | Efficiency | Max Healing | Cost           |
 | ------------------------------------------------------------------------------------------------------------------------------------ | ---------------- | ----------------- | ---------- | ----------- | -------------- |
-| <img align="center" width="32" src="https://github.com/fantasydisconnects/notTheMelvorYouKnow/blob/main/assets/shop/autoeat_iv.png"> | Auto Eat Tier IV | 45%               | 110%       | 90%         | 100,000,000 GP |
-| <img align="center" width="32" src="https://github.com/fantasydisconnects/notTheMelvorYouKnow/blob/main/assets/shop/autoeat_v.png">  | Auto Eat Tier V  | 50%               | 120%       | 95%         | 500,000,000 GP |
+| <img align="middle" width="32" src="https://github.com/fantasydisconnects/notTheMelvorYouKnow/blob/main/assets/shop/autoeat_iv.png"> | Auto Eat Tier IV | 45%               | 110%       | 90%         | 100,000,000 GP |
+| <img align="middle" width="32" src="https://github.com/fantasydisconnects/notTheMelvorYouKnow/blob/main/assets/shop/autoeat_v.png">  | Auto Eat Tier V  | 50%               | 120%       | 95%         | 500,000,000 GP |
 
 # Skill Upgrades
 
