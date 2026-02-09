@@ -146,3 +146,12 @@
 | Adamant Fletching Tools | 70                | 3,500,000 | +1                 | +3                  | +1%                        | +5%                         |
 | Rune Fletching Tools    | 85                | 5,000,000 | —                  | +3                  | +1%                        | +6%                         |
 | Dragon Fletching Tools  | 95                | 7,000,000 | +1                 | +4                  | +1%                        | +7%                         |
+
+# Slayer
+## Summoner Slayer Armour
+| Name                            | Cost (SC) | Unlock Requirement | Purchase Requirement             |
+| ------------------------------- | --------- | ------------------ | -------------------------------- |
+| Slayer Summoner Mask (Basic)    | 10,000    | None               | 15 Normal Slayer Tasks Completed |
+| Slayer Summoner Gown (Basic)    | 10,000    | None               | 15 Normal Slayer Tasks Completed |
+| Slayer Summoner Kilt (Basic)    | 10,000    | None               | 15 Normal Slayer Tasks Completed |
+| Slayer Summoner Sandals (Basic) | 10,000    | None               | 15 Normal Slayer Tasks Completed |
