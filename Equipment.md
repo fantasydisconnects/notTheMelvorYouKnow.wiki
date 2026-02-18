@@ -6,10 +6,3 @@
 | Slayer Summoner Gown (Basic)    | 1 DR    | Max Hit: -10%, +10% Chance to Preserve Summoning Charges, -10% Summoning Attack Interval, +10% Summoning Max Hit, +2.5% Slayer XP, +2.5% Slayer Area Effect Negation, +1% Damage Dealt to Slayer Tasks, +1% Slayer Coins Gained | None       | None      | Yes         |
 | Slayer Summoner Kilt (Basic)    | 1 DR    | Max Hit: -10%, +10% Chance to Preserve Summoning Charges, -10% Summoning Attack Interval, +10% Summoning Max Hit, +2.5% Slayer XP, +2.5% Slayer Area Effect Negation, +1% Damage Dealt to Slayer Tasks, +1% Slayer Coins Gained | None       | None      | Yes         |
 | Slayer Summoner Sandals (Basic) | 1 DR    | Max Hit: -10%, +10% Chance to Preserve Summoning Charges, -10% Summoning Attack Interval, +10% Summoning Max Hit, +2.5% Slayer XP, +2.5% Slayer Area Effect Negation, +1% Damage Dealt to Slayer Tasks, +1% Slayer Coins Gained | None       | None      | Yes         |
-
-
-# Summoning Equipment
-## Weapons
-| Name               | Bonuses | Modifiers                                                                                                                                                           | Equip Req.   | Synergies                                                                          | Upgradeable |
-| ------------------ | ------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | ---------------------------------------------------------------------------------- | ----------- |
-| Spiritcaller Staff | None    | Your attacks deal no damage, -10% Summoning Attack Interval, +100% Summoning Max Hit. +10% chance on Summon Attack to apply a random Elemental Effect to the Enemy. | 40 Summoning | Book of Occults: +10% chance on Summon Attack to apply a random Curse to the Enemy | No          |
