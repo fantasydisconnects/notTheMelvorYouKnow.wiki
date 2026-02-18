@@ -20,7 +20,7 @@
 | Rune Sword (B)    | No         | 2.3s         | 42       | 21        | 17        | 41        | 0          | 0         | 0         | 0          | 0         | —          | +10% melee max hit vs blessing-vulnerable monsters | —       | 40 Attack, 40 Prayer |
 | Dragon Sword (B)  | No         | 2.3s         | 69       | 43        | 28        | 65        | 0          | 0         | 0         | 0          | 0         | —          | +10% melee max hit vs blessing-vulnerable monsters | —       | 60 Attack, 60 Prayer |
 
-### Silvered
+#### Silvered
 | Name              | Two Handed | Attack Speed | Stab Atk | Slash Atk | Block Atk | Melee Str | Ranged Str | Magic Str | Melee Def | Ranged Def | Magic Def | Resistance | Modifiers                                        | Effects | Equip Req |
 | ----------------- | ---------- | ------------ | -------- | --------- | --------- | --------- | ---------- | --------- | --------- | ---------- | --------- | ---------- | ------------------------------------------------ | ------- | --------- |
 | Bronze Sword (S)  | No         | 2.3s         | 11       | 4         | 3         | 7         | 0          | 0         | 0         | 0          | 0         | —          | +10% melee max hit vs silver-vulnerable monsters | —       | 1 Attack  |
@@ -32,9 +32,7 @@
 | Rune Sword (S)    | No         | 2.3s         | 42       | 21        | 17        | 41        | 0          | 0         | 0         | 0          | 0         | —          | +10% melee max hit vs silver-vulnerable monsters | —       | 40 Attack |
 | Dragon Sword (S)  | No         | 2.3s         | 69       | 43        | 28        | 65        | 0          | 0         | 0         | 0          | 0         | —          | +10% melee max hit vs silver-vulnerable monsters | —       | 60 Attack |
 
-### Blessed + Silvered
-# Weapons
-## Swords
+#### Blessed + Silvered
 
 | Name               | Two Handed | Attack Speed | Stab Atk | Slash Atk | Block Atk | Melee Str | Ranged Str | Magic Str | Melee Def | Ranged Def | Magic Def | Resistance | Modifiers                                                         | Effects | Equip Req            |
 | ------------------ | ---------- | ------------ | -------- | --------- | --------- | --------- | ---------- | --------- | --------- | ---------- | --------- | ---------- | ----------------------------------------------------------------- | ------- | -------------------- |
