@@ -1,7 +1,14 @@
 # Weapons
-## Swords
+## Magic Weapons
+### Staves
+| Name               | Bonuses | Modifiers                                                                                                                                                           | Equip Req.   | Synergies                                                                          | Upgradeable |
+| ------------------ | ------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | ---------------------------------------------------------------------------------- | ----------- |
+| Spiritcaller Staff | None    | Your attacks deal no damage, -10% Summoning Attack Interval, +100% Summoning Max Hit. +10% chance on Summon Attack to apply a random Elemental Effect to the Enemy. | 40 Summoning | Book of Occults: +10% chance on Summon Attack to apply a random Curse to the Enemy | No          |
 
-### Blessed
+## Melee Weapons
+### Swords
+
+#### Blessed
 | Name              | Two Handed | Attack Speed | Stab Atk | Slash Atk | Block Atk | Melee Str | Ranged Str | Magic Str | Melee Def | Ranged Def | Magic Def | Resistance | Modifiers                                          | Effects | Equip Req            |
 | ----------------- | ---------- | ------------ | -------- | --------- | --------- | --------- | ---------- | --------- | --------- | ---------- | --------- | ---------- | -------------------------------------------------- | ------- | -------------------- |
 | Bronze Sword (B)  | No         | 2.3s         | 11       | 4         | 3         | 7         | 0          | 0         | 0         | 0          | 0         | —          | +10% melee max hit vs blessing-vulnerable monsters | —       | 1 Attack, 1 Prayer   |
