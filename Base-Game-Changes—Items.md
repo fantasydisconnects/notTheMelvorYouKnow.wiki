@@ -20,11 +20,11 @@
 * +100% Crit Multiplier
 * +50% of Strength Level added as Hidden Levels
 ##### [Special Attacks](https://github.com/fantasydisconnects/notTheMelvorYouKnow/wiki/Special-Attacks#2h-swords)
-* Wide Slash (10%)
-* Whirlwind (10%)
-* True Strike (10%)
-* Counterattack (10%)
-* Pommel Bash (10%)
+* [Wide Slash](https://github.com/fantasydisconnects/notTheMelvorYouKnow/wiki/Special-Attacks#2h-swords)  (10%)
+* [Whirlwind](https://github.com/fantasydisconnects/notTheMelvorYouKnow/wiki/Special-Attacks#2h-swords)  (10%)
+* [True Strike](https://github.com/fantasydisconnects/notTheMelvorYouKnow/wiki/Special-Attacks#2h-swords) (10%)
+* [Counterattack](https://github.com/fantasydisconnects/notTheMelvorYouKnow/wiki/Special-Attacks#2h-swords)  (10%)
+* [Pommel Bash](https://github.com/fantasydisconnects/notTheMelvorYouKnow/wiki/Special-Attacks#2h-swords)  (10%)
 
 #### Daggers
 ##### Equipment Stats
@@ -34,9 +34,9 @@
 * +25% Melee Crit Chance
 * -10% Flat Enemy DR
 ##### ##### [Special Attacks](https://github.com/fantasydisconnects/notTheMelvorYouKnow/wiki/Special-Attacks#daggers)
-* Wild Strike (10%)
-* Heartseeker (10%)
-* Deadly Delivery (10%)
+* [Wild Strike](https://github.com/fantasydisconnects/notTheMelvorYouKnow/wiki/Special-Attacks#daggers)  (10%)
+* [Heartseeker](https://github.com/fantasydisconnects/notTheMelvorYouKnow/wiki/Special-Attacks#daggers) (10%)
+* [Deadly Delivery](https://github.com/fantasydisconnects/notTheMelvorYouKnow/wiki/Special-Attacks#daggers) (10%)
 
 #### Swords
 ##### Equipment Stats
