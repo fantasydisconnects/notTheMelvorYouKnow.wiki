@@ -8,7 +8,7 @@
 * +46 Slash Attack Bonus (+7 -> +53)
 * +44 Block Attack Bonus (+7 -> +51)
 * +48 Melee Defence Bonus (+0 -> +48)
-##### Special Attacks
+##### [Special Attacks](https://github.com/fantasydisconnects/notTheMelvorYouKnow/wiki/Special-Attacks#dirks)
 * Disrupting Stab (10%)
 * Crippling Strike (10%)
 
@@ -19,7 +19,7 @@
 * +10% Melee Crit Chance
 * +100% Crit Multiplier
 * +50% of Strength Level added as Hidden Levels
-##### Special Attacks
+##### [Special Attacks](https://github.com/fantasydisconnects/notTheMelvorYouKnow/wiki/Special-Attacks#2h-swords)
 * Wide Slash (10%)
 * Whirlwind (10%)
 * True Strike (10%)
@@ -33,7 +33,7 @@
 ##### Modifiers
 * +25% Melee Crit Chance
 * -10% Flat Enemy DR
-##### Special Attacks
+##### ##### [Special Attacks](https://github.com/fantasydisconnects/notTheMelvorYouKnow/wiki/Special-Attacks#daggers)
 * Wild Strike (10%)
 * Heartseeker (10%)
 * Deadly Delivery (10%)
