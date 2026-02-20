@@ -8,9 +8,9 @@
 * +46 Slash Attack Bonus (+7 -> +53)
 * +44 Block Attack Bonus (+7 -> +51)
 * +48 Melee Defence Bonus (+0 -> +48)
-##### Special Attacks
-* [Disrupting Stab](https://github.com/fantasydisconnects/notTheMelvorYouKnow/wiki/Special-Attacks#dirks) (10%)
-* [Crippling Strike](https://github.com/fantasydisconnects/notTheMelvorYouKnow/wiki/Special-Attacks#dirks) (10%)
+##### [Special Attacks](https://github.com/fantasydisconnects/notTheMelvorYouKnow/wiki/Special-Attacks#dirks)
+* Disrupting Stab (10%)
+* Crippling Strike (10%)
 
 ## Weapons
 ### Melee
