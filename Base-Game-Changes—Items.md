@@ -3,11 +3,11 @@
 ### Melee
 #### Knight's Defender
 ##### Equipment Stats
-* +13 Melee Strength Bonus
-* +48 Stab Attack Bonus
-* +46 Slash Attack Bonus
-* +44 Block Attack Bonus
-* +48 Melee Defence Bonus
+* +13 Melee Strength Bonus (+7 -> +20)
+* +48 Stab Attack Bonus (+7 -> +55)
+* +46 Slash Attack Bonus (+7 -> +53)
+* +44 Block Attack Bonus (+7 -> +51)
+* +48 Melee Defence Bonus (+0 -> +48)
 ##### Special Attacks
 * Disrupting Stab (10%)
 * Crippling Strike (10%)
@@ -28,15 +28,15 @@
 
 #### Daggers
 ##### Equipment Stats
-* Stab Attack Bonus has been doubled
-* Melee Strength Bonus has been halved
+* Stab Attack Bonus has been **doubled**
+* Melee Strength Bonus has been **halved**
 ##### Modifiers
 * +25% Melee Crit Chance
 * -10% Flat Enemy DR
 ##### Special Attacks
-* Wild Strike
-* Heartseeker
-* Deadly Delivery
+* Wild Strike (10%)
+* Heartseeker (10%)
+* Deadly Delivery (10%)
 
 #### Swords
 ##### Equipment Stats
