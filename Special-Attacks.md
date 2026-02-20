@@ -1,0 +1,7 @@
+# Weapon Special Attacks
+## Daggers
+| Name        | Description                                                                                                 | Default Chance | Damage     | Pre-Hit Effects | On-Hit Effects                                  | Can't Miss? | Can Normal Attack? | Attack Count | Attack Interval | Lifesteal |
+| ----------- | ----------------------------------------------------------------------------------------------------------- | -------------- | ---------- | --------------- | ----------------------------------------------- | ----------- | ------------------ | ------------ | --------------- | --------- |
+| Wild Strike | Attack twice for 60%. On hit, inflict a 100% Bleed on the Enemy, then gain -10% Attack Interval for 2 turns. | 10%            | 60% Normal | --              | Bleed 100, -10% Attack Interval (Self, 2 turns) | No          | Yes                | 1            | 50ms            | 0%        |
+|             |                                                                                                             |                |            |                 |                                                 |             |                    |              |                 |           |
+|             |                                                                                                             |                |            |                 |                                                 |             |                    |              |                 |           |
