@@ -1,3 +1,5 @@
+# Accessories
+
 # Offhand
 | Name         | Two Handed | Attack Speed | Stab Atk | Slash Atk | Block Atk | Melee Str | Ranged Str | Magic Str | Melee Def | Ranged Def | Magic Def | Resistance | Modifiers                                                                                                    | Effects | Special Attacks                   | Equip Req |
 | ------------ | ---------- | ------------ | -------- | --------- | --------- | --------- | ---------- | --------- | --------- | ---------- | --------- | ---------- | ------------------------------------------------------------------------------------------------------------ | ------- | --------------------------------- | --------- |
@@ -11,6 +13,8 @@
 | Silver Dirk  | No         | —            | 42       | 40        | 38        | 16        | 0          | 0         | 42        | 0          | 0         | —          | (MELEE, Normal) -0.08s Attack Interval, -5% Normal DR, +3 Stab/Slash/Block; +5% Reflect vs Silver-Vulnerable | —       | Disrupting Stab, Crippling Strike | 50 Attack |
 | Dragon Dirk  | No         | —            | 50       | 48        | 46        | 18        | 0          | 0         | 50        | 0          | 0         | —          | (MELEE, Normal) -0.09s Attack Interval, -5% Normal DR, +3 Stab/Slash/Block                                   | —       | Disrupting Stab, Crippling Strike | 60 Attack |
 
+# Rings
+
 # Slayer Equipment
 ## Armour
 | Name                            | Bonuses | Modifiers                                                                                                                                                                                                                       | Equip Req. | Synergies | Upgradeable |
@@ -19,3 +23,5 @@
 | Slayer Summoner Gown (Basic)    | 1 DR    | Max Hit: -10%, +10% Chance to Preserve Summoning Charges, -10% Summoning Attack Interval, +10% Summoning Max Hit, +2.5% Slayer XP, +2.5% Slayer Area Effect Negation, +1% Damage Dealt to Slayer Tasks, +1% Slayer Coins Gained | None       | None      | Yes         |
 | Slayer Summoner Kilt (Basic)    | 1 DR    | Max Hit: -10%, +10% Chance to Preserve Summoning Charges, -10% Summoning Attack Interval, +10% Summoning Max Hit, +2.5% Slayer XP, +2.5% Slayer Area Effect Negation, +1% Damage Dealt to Slayer Tasks, +1% Slayer Coins Gained | None       | None      | Yes         |
 | Slayer Summoner Sandals (Basic) | 1 DR    | Max Hit: -10%, +10% Chance to Preserve Summoning Charges, -10% Summoning Attack Interval, +10% Summoning Max Hit, +2.5% Slayer XP, +2.5% Slayer Area Effect Negation, +1% Damage Dealt to Slayer Tasks, +1% Slayer Coins Gained | None       | None      | Yes         |
+
+# Tools
