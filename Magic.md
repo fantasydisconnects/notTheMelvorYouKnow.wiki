@@ -11,10 +11,10 @@
 ## Ancient Magicks
 | Spell         | Requirements                                             | Description                                                                | Runes                           | Category          |
 | ------------- | -------------------------------------------------------- | -------------------------------------------------------------------------- | ------------------------------- | ----------------- |
-| Zephyr Strike | 54 Magic, 100 Hall of Wizards completions, Ancient Staff | Deals up to 70 damage and applies Frostburn on hit.                        | 15 Air Runes, 3 Ancient Runes   | Air & Elemental   |
+| Zephyr Strike | 54 Magic, 100 Hall of Wizards completions | Deals up to 70 damage and applies Frostburn on hit.                        | 15 Air Runes, 3 Ancient Runes   | Air & Elemental   |
 | Cold Snap     | 58 Magic, 100 Hall of Wizards completions                | Deals up to 80 damage and applies Slow for 2 turns (20% magnitude) on hit. | 15 Water Runes, 3 Ancient Runes | Water & Elemental |
 | Avalanche     | 62 Magic, 100 Hall of Wizards completions                | Deals up to 90 damage and applies a 100% Bleed on hit.                     | 15 Earth Runes, 2 Ancient Runes | Earth & Elemental |
-| Fierce Flames | 66 Magic, 100 Hall of Wizards completions, Ancient Staff | Deals up to 100 damage and applies Burn on hit.                            | 15 Fire Runes, 3 Ancient Runes  | Fire & Elemental  |
+| Fierce Flames | 66 Magic, 100 Hall of Wizards completions | Deals up to 100 damage and applies Burn on hit.                            | 15 Fire Runes, 3 Ancient Runes  | Fire & Elemental  |
 
 
 ## Occult Magic
