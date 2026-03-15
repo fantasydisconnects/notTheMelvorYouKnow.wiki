@@ -10,7 +10,7 @@
 
 [Items (General)](https://github.com/fantasydisconnects/notTheMelvorYouKnow/wiki/Item)
 
-[Mastery Tokens](https://github.com/fantasydisconnects/notTheMelvorYouKnow/wiki/Mastery_Token)
+[Mastery Tokens](https://github.com/fantasydisconnects/notTheMelvorYouKnow/wiki/Mastery-Token)
 
 [Openable Items](https://github.com/fantasydisconnects/notTheMelvorYouKnow/wiki/Openable)
 
