@@ -6,20 +6,20 @@
 
 [Food](https://github.com/fantasydisconnects/notTheMelvorYouKnow/wiki/Food)
 
-[Gem](https://github.com/fantasydisconnects/notTheMelvorYouKnow/wiki/Gem)
+[Gems](https://github.com/fantasydisconnects/notTheMelvorYouKnow/wiki/Gems)
 
-[Item](https://github.com/fantasydisconnects/notTheMelvorYouKnow/wiki/Item)
+[Items (General)](https://github.com/fantasydisconnects/notTheMelvorYouKnow/wiki/Item)
 
-[Mastery Token](https://github.com/fantasydisconnects/notTheMelvorYouKnow/wiki/Mastery_Token)
+[Mastery Tokens](https://github.com/fantasydisconnects/notTheMelvorYouKnow/wiki/Mastery_Token)
 
-[Openable](https://github.com/fantasydisconnects/notTheMelvorYouKnow/wiki/Openable)
+[Openable Items](https://github.com/fantasydisconnects/notTheMelvorYouKnow/wiki/Openable)
 
-[Potion](https://github.com/fantasydisconnects/notTheMelvorYouKnow/wiki/Potion)
+[Potions](https://github.com/fantasydisconnects/notTheMelvorYouKnow/wiki/Potion)
 
-[Readable](https://github.com/fantasydisconnects/notTheMelvorYouKnow/wiki/Readable)
+[Readable Items](https://github.com/fantasydisconnects/notTheMelvorYouKnow/wiki/Readable)
 
-[Rune](https://github.com/fantasydisconnects/notTheMelvorYouKnow/wiki/Rune)
+[Runes](https://github.com/fantasydisconnects/notTheMelvorYouKnow/wiki/Rune)
 
-[Token](https://github.com/fantasydisconnects/notTheMelvorYouKnow/wiki/Token)
+[Tokens](https://github.com/fantasydisconnects/notTheMelvorYouKnow/wiki/Token)
 
-[Weapon](https://github.com/fantasydisconnects/notTheMelvorYouKnow/wiki/Weapon)
+[Weapons](https://github.com/fantasydisconnects/notTheMelvorYouKnow/wiki/Weapons)
