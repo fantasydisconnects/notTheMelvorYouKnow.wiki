@@ -1,8 +1,4 @@
 # Buffs
-## Hitpoints Increase
-Increases target's maximum hitpoints by some amount.
-## Resistance Increase
-Increases target's resistance by some amount.
 
 # Debuffs
 ## Blind
@@ -13,8 +9,6 @@ Increases target's attack interval by 10%, and prevents them from evading, regen
 Turns target into a harmless cow for some time.
 ## Shock
 Reduces target's accuracy rating by some amount per stack, up to 10 stacks.
-## Strength Decrease
-Decreases target's melee max hit by some amount.
 
 ## Heal Immune
 Prevents the target from using any regen or healing.
