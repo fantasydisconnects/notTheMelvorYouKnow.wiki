@@ -17,7 +17,7 @@
 | Fierce Flames | 66 Magic, 100 Hall of Wizards completions | Deals up to 100 damage and applies Burn on hit.                            | 15 Fire Runes, 3 Ancient Runes  | Fire & Elemental  |
 
 
-## Occult Magic
+## **NEW: Occult Magic**
 | Spell       | Requirements | Description                                                         | Runes                       | Category       |
 | ----------- | ------------ | ------------------------------------------------------------------- | --------------------------- | -------------- |
 | Grave Touch | 30 Magic     | Deals up to 100 damage and applies Heal Immunity for 1 turn on hit. | 1 Death Rune, 1 Spirit Rune | Spirit & Death |
