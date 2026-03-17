@@ -19,10 +19,17 @@
 | Passives: None                                  |
 
 # Drops
-## Bones
+
+## Always Drops
 | Item             | Qty   |
 | ---------------- | ----- |
-| Bones | 1|
+| Bones            | 1     |
+
+## Currency
+| Currency | Amount |
+| -------- | ------ |
+| GP | 1 - 10 |
+
 ## Loot Table
 | Item                               | Qty   | Chance    |
 | ---------------------------------- | ----- | --------- |
