@@ -1,9 +1,4 @@
 # General Upgrades
-## Miscellaneous
-| Upgrade        | Description                                                 | Cost (GP)   | Requirements |
-| -------------- | ----------------------------------------------------------- | ----------- | ------------ |
-| Multi-Tree II  | Unlock the ability to cut 3 different trees in Woodcutting. | 25,000,000  | None         |
-| Multi-Tree III | Unlock the ability to cut 4 different trees in Woodcutting. | 150,000,000 | None         |
 
 ## Auto Eat
 | Tier | Minimum Threshold | Efficiency | Max Healing | Cost (GP)   |
