@@ -88,4 +88,4 @@ In addition to the below loot, each monster in a Stronghold drops its normal loo
 # Tasks
 | Task | Requirements | Rewards |
 | ---- | ------------ | ------- |
-| [Master](https://github.com/fantasydisconnects/notTheMelvorYouKnow/wiki/Township#tasks) | 100 Bane, Eternal Husk | 50,000,000 GP<br>5,000,000 SC<br>1 Cursed Enhancement (Superior) |
+| [Master](https://github.com/fantasydisconnects/notTheMelvorYouKnow/wiki/Township#tasks) | 100 [Bane, Eternal Husk](https://github.com/fantasydisconnects/notTheMelvorYouKnow/wiki/Monsters | 50,000,000 GP<br>5,000,000 SC<br>1 Cursed Enhancement (Superior) |
