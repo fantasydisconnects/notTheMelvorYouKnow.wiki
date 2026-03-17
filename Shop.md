@@ -3,8 +3,8 @@
 ## Auto Eat
 | Tier | Minimum Threshold | Efficiency | Max Healing | Cost (GP)   |
 | ---- | ----------------- | ---------- | ----------- | ----------- |
-| IV   | 45%               | 110%       | 90%         | 100,000,000 |
-| V    | 47.5%             | 115%       | 95%         | 500,000,000 |
+| IV   | 45%               | 110%       | 90%         | 1,000,000,000 |
+| V    | 47.5%             | 115%       | 95%         | 5,000,000,000 |
 
 # Combat Mastery Upgrades
 | Upgrade               | Description                                                                                                                            | Cost                         | Requirements                              |
