@@ -1,7 +1,6 @@
 # Key
 👹 - Monster  
 📛 - Name  
-🪪 - ID  
 ⚔️ - Combat Level  
 ❤️ - Hitpoints  
 👟 - Attack Speed (s)  
