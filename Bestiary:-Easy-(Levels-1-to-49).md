@@ -1,17 +1,17 @@
 # Key
-👹 - Monster
-📛 - Name
-🪪 - ID
-⚔️ - Combat Level
-❤️ - Hitpoints
-👟 - Attack Speed (s)
-⚔️ - Combat Style
-🪄 - Magic (Attack Style)
-🗡️ - Melee (Attack Style)
-🏹 - Ranged (Attack Style)
-❔ - Random (Attack Style)
-🛡️ - Resistance(s)
-🦴 - Always Drops
+👹 - Monster  
+📛 - Name  
+🪪 - ID  
+⚔️ - Combat Level  
+❤️ - Hitpoints  
+👟 - Attack Speed (s)  
+⚔️ - Combat Style  
+🪄 - Magic (Attack Style)  
+🗡️ - Melee (Attack Style)  
+🏹 - Ranged (Attack Style)  
+❔ - Random (Attack Style)  
+🛡️ - Resistance(s)  
+🦴 - Always Drops  
 🗺️ - Location(s)
 
 # Bestiary: Easy (Levels 1 to 49)
