@@ -10,4 +10,4 @@
 
 * ## [Bestiary: Legendary (Levels 790 to 999)](https://github.com/fantasydisconnects/notTheMelvorYouKnow/wiki/Bestiary:-Legendary-(Levels-790-to-999))
 
-* ## [Bestiary: Mythical (Level 1,000+)](https://github.com/fantasydisconnects/notTheMelvorYouKnow/wiki/Bestiary:-Mythical-(Level-1000))
+* ## [Bestiary: Mythical (Level 1,000+)](https://github.com/fantasydisconnects/notTheMelvorYouKnow/wiki/Bestiary:-Mythical-(Level-1,000-))
